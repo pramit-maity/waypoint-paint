@@ -1,0 +1,13 @@
+Vulkan / llvmpipe (LLVM 19.1.7, 256 bits) / Cpu / Mesa 25.0.7-2+deb13u1 (LLVM 19.1.7)
+paint: no suitable Vulkan/DX12 adapter. llvmpipe (LLVM 19.1.7, 256 bits) (Cpu) rejected by hardware-only mode
+paint: no suitable Vulkan/DX12 adapter. llvmpipe (LLVM 19.1.7, 256 bits) (Cpu) rejected by hardware-only mode
+1060 x 650 / 6 triangles / Vulkan / llvmpipe (LLVM 19.1.7, 256 bits) / Cpu / Mesa 25.0.7-2+deb13u1 (LLVM 19.1.7) / peak RGB 1.0000 x white
+640 x 440 / 4 triangles / Vulkan / llvmpipe (LLVM 19.1.7, 256 bits) / Cpu / Mesa 25.0.7-2+deb13u1 (LLVM 19.1.7) / peak RGB 2.4941 x white
+1200 x 720 / 150530 triangles / Vulkan / llvmpipe (LLVM 19.1.7, 256 bits) / Cpu / Mesa 25.0.7-2+deb13u1 (LLVM 19.1.7) / peak RGB 5.2520 x white
+1200 x 720 / 150530 triangles / Rust CPU / peak RGB 5.2544 x white
+1184 x 768 / 70 triangles / Vulkan / llvmpipe (LLVM 19.1.7, 256 bits) / Cpu / Mesa 25.0.7-2+deb13u1 (LLVM 19.1.7) / peak RGB 1.0000 x white
+1200 x 720 / 150530 triangles / Vulkan / llvmpipe (LLVM 19.1.7, 256 bits) / Cpu / Mesa 25.0.7-2+deb13u1 (LLVM 19.1.7) / peak RGB 5.2520 x white
+43ae088605d395a0c3626d802295a6f37376ba13890b812a28e488a57348a474  examples/orbit-pq.png
+12dbc6664b66e897138ad5e33454eeffe6c76112775758beef166083377f443c  examples/orbit.png
+paint.exe: OK
+paint: no suitable Vulkan/DX12 adapter. SwiftShader Device (Subzero) (Cpu) rejected by hardware-only mode

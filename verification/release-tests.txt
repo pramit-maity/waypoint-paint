@@ -1,0 +1,122 @@
+   Compiling browser-paint v0.3.0
+    Finished `release` profile [optimized] target(s) in 1.82s
+     Running unittests src/lib.rs
+
+running 1 test
+test stage::program::typed_shader ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/cli.rs
+
+running 6 tests
+test dedicated_help ... ok
+test built_in_checks ... ok
+test protects_inputs_and_existing_output ... ok
+test local_png_and_font ... ok
+test rejects_bad_arguments ... ok
+test replay_list_and_scale ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/edges.rs
+
+running 10 tests
+test alternate_spacing_is_opt_in ... ok
+test backdrop_blurs_only_the_clipped_area ... ok
+test doubled_border_uses_device_thirds ... ok
+test blur_draws_from_outside_the_view ... ok
+test blurred_oversized_fill_has_no_faint_edge ... ok
+test expansion_is_bounded ... ok
+test fractional_image_crop_keeps_bounds ... ok
+test drop_shadow_source_beyond_all_edges ... ok
+test clipping_happens_after_the_filter_chain ... ok
+test shadows_respect_parent_scale ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/render.rs
+
+running 29 tests
+test bad_effects ... ok
+test alpha_is_premultiplied ... ok
+test bright_blend_stays_in_gamut ... ok
+test border_separate_edges ... ok
+test collapsed_transform ... ok
+test dark_blend_preserves_luminosity ... ok
+test gradient_transparent_stop_keeps_hue ... ok
+test invalid_glyph_index ... ok
+test intrinsic_image_matches_integer_tie_rule ... ok
+test layered_background_order ... ok
+test missing_image ... ok
+test missing_layout_target ... ok
+test limits_depth ... ok
+test malformed_assets ... ok
+test matrix_can_swap_red_and_blue ... ok
+test invalid_paths ... ok
+test nested_clip_and_transform ... ok
+test luminance_not_just_alpha ... ok
+test opacity_is_applied_once ... ok
+test rejects_invalid_geometry ... ok
+test prepositioned_glyphs ... ok
+test rejects_misspelled_property ... ok
+test png_and_rgba_match ... ok
+test rejects_unknown_command ... ok
+test unknown_colors ... ok
+test scale_and_size_limits ... ok
+test mixed_script_and_decoration ... ok
+test layout_snapshot_round_trip ... ok
+test compare_all_cases_with_serialized_commands ... ok
+
+test result: ok. 29 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+     Running tests/stage.rs
+
+running 15 tests
+test fp16_overflow_is_rejected ... ok
+test alpha_order_and_no_double_hit_on_diagonal ... ok
+test hdr_png_roundtrip ... ok
+test hdr_texel_and_mapping ... ok
+test p3_and_pq_preserve_wide_gamut ... ok
+test p3_inside_bt2020_roundtrips ... ok
+test invalid_geometry_and_limits ... ok
+test linear_exr_roundtrip ... ok
+test pq_known_values ... ok
+test transparent_edge_and_nonzero_origin ... ok
+test scrgb_units_and_alpha ... ok
+test sdr_and_hdr_have_different_blending_spaces ... ok
+test near_clip_and_perspective_colors ... ok
+test occlusion_and_outside ... ok
+Adapter Vulkan / llvmpipe (LLVM 19.1.7, 256 bits) / Cpu / Mesa 25.0.7-2+deb13u1 (LLVM 19.1.7)
+depth 1x mean max-channel error 0.0000000, 0/4355 above 0.04
+depth 2x mean max-channel error 0.0000000, 0/4355 above 0.04
+alpha 1x mean max-channel error 0.0000000, 0/4225 above 0.04
+alpha 2x mean max-channel error 0.0000000, 0/4225 above 0.04
+clip 1x mean max-channel error 0.0000794, 0/8051 above 0.04
+clip 2x mean max-channel error 0.0000753, 0/8051 above 0.04
+normal 1x mean max-channel error 0.0000949, 0/17875 above 0.04
+normal 2x mean max-channel error 0.0000894, 0/17875 above 0.04
+orbit 1x mean max-channel error 0.0001150, 2/96000 above 0.04
+orbit 2x mean max-channel error 0.0000931, 0/96000 above 0.04
+test gpu_vs_reference ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.06s
+
+   Doc-tests browser_paint
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+    Checking browser-paint v0.3.0
+    Finished `release` profile [optimized] target(s) in 2.32s
+   Compiling browser-paint v0.3.0
+    Finished `release` profile [optimized] target(s) in 12.95s
+paint.exe: PE32+ executable for MS Windows 5.02 (console), x86-64 (stripped to external PDB), 9 sections
+fc7a0556233b86bf437f9ef9f9c646c206e46ce4af027ecac4b91889082a0906  paint.exe

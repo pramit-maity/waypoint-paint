@@ -1,0 +1,193 @@
+   Compiling autocfg v1.5.2
+   Compiling cfg_aliases v0.2.2
+   Compiling syn v3.0.10
+   Compiling syn v2.0.119
+   Compiling bitflags v2.13.2
+   Compiling arrayvec v0.7.9
+   Compiling smallvec v1.16.7
+   Compiling zerocopy v0.8.66
+   Compiling num-traits v0.2.19
+   Compiling thiserror v2.0.21
+   Compiling libc v0.2.192
+   Compiling foldhash v0.1.5
+   Compiling parking_lot_core v0.9.12
+   Compiling hashbrown v0.15.5
+   Compiling naga v26.0.0
+   Compiling ash v0.38.0+1.3.281
+   Compiling equivalent v1.0.3
+   Compiling bit-vec v0.8.0
+   Compiling termcolor v1.4.1
+   Compiling hashbrown v0.17.2
+   Compiling scopeguard v1.2.0
+   Compiling unicode-width v0.2.3
+   Compiling codespan-reporting v0.12.0
+   Compiling lock_api v0.4.14
+   Compiling indexmap v2.15.0
+   Compiling bit-set v0.8.0
+   Compiling gpu-alloc-types v0.3.1
+   Compiling gpu-descriptor-types v0.2.0
+   Compiling spirv v0.3.0+sdk-1.3.268.0
+   Compiling wgpu-hal v26.0.6
+   Compiling bytemuck_derive v1.12.1
+   Compiling thiserror-impl v2.0.21
+   Compiling libloading v0.8.9
+   Compiling once_cell v1.21.4
+   Compiling target-features v0.1.6
+   Compiling rustc-hash v1.1.0
+   Compiling bytemuck v1.25.2
+   Compiling hexf-parse v0.2.1
+   Compiling gpu-descriptor v0.3.2
+   Compiling wgpu-types v26.0.0
+   Compiling gpu-alloc v0.6.2
+   Compiling parking_lot v0.12.5
+   Compiling ordered-float v5.0.0
+   Compiling profiling v1.0.18
+   Compiling renderdoc-sys v1.1.0
+   Compiling raw-window-handle v0.6.2
+   Compiling euclid v0.22.14
+   Compiling wgpu-core v26.0.1
+   Compiling litrs v1.1.0
+   Compiling zerocopy-derive v0.8.66
+   Compiling lyon_geom v1.0.20
+   Compiling document-features v0.2.12
+   Compiling multiversion-macros v0.8.1
+   Compiling phf_macros v0.11.3
+   Compiling wgpu v26.0.1
+   Compiling tiny-skia-path v0.11.4
+   Compiling phf v0.11.3
+   Compiling lyon_path v1.0.19
+   Compiling multiversion v0.8.1
+   Compiling serde_derive v1.0.230
+   Compiling zune-inflate v0.2.55
+   Compiling kurbo v0.11.3
+   Compiling float_next_after v1.0.0
+   Compiling static_assertions v1.1.0
+   Compiling bit_field v0.10.4
+   Compiling lebe v0.5.3
+   Compiling rustybuzz v0.20.1
+   Compiling svgtypes v0.15.3
+   Compiling lyon_tessellation v1.0.23
+   Compiling tiny-skia v0.11.4
+   Compiling serde v1.0.230
+   Compiling csscolorparser v0.7.2
+   Compiling pollster v0.4.0
+   Compiling glam v0.30.10
+   Compiling half v2.7.1
+   Compiling exr v1.74.3
+   Compiling wgpu-core-deps-windows-linux-android v26.0.0
+   Compiling browser-paint v0.3.0
+    Finished `test` profile [unoptimized] target(s) in 41.15s
+     Running unittests src/lib.rs
+
+running 1 test
+test stage::program::typed_shader ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/cli.rs
+
+running 6 tests
+test dedicated_help ... ok
+test protects_inputs_and_existing_output ... ok
+test rejects_bad_arguments ... ok
+test built_in_checks ... ok
+test local_png_and_font ... ok
+test replay_list_and_scale ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.13s
+
+     Running tests/edges.rs
+
+running 10 tests
+test expansion_is_bounded ... ok
+test doubled_border_uses_device_thirds ... ok
+test fractional_image_crop_keeps_bounds ... ok
+test backdrop_blurs_only_the_clipped_area ... ok
+test shadows_respect_parent_scale ... ok
+test alternate_spacing_is_opt_in ... ok
+test blur_draws_from_outside_the_view ... ok
+test drop_shadow_source_beyond_all_edges ... ok
+test blurred_oversized_fill_has_no_faint_edge ... ok
+test clipping_happens_after_the_filter_chain ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/render.rs
+
+running 29 tests
+test alpha_is_premultiplied ... ok
+test bad_effects ... ok
+test border_separate_edges ... ok
+test collapsed_transform ... ok
+test bright_blend_stays_in_gamut ... ok
+test gradient_transparent_stop_keeps_hue ... ok
+test invalid_paths ... ok
+test dark_blend_preserves_luminosity ... ok
+test intrinsic_image_matches_integer_tie_rule ... ok
+test layered_background_order ... ok
+test invalid_glyph_index ... ok
+test malformed_assets ... ok
+test limits_depth ... ok
+test matrix_can_swap_red_and_blue ... ok
+test luminance_not_just_alpha ... ok
+test missing_image ... ok
+test rejects_invalid_geometry ... ok
+test opacity_is_applied_once ... ok
+test nested_clip_and_transform ... ok
+test missing_layout_target ... ok
+test rejects_misspelled_property ... ok
+test rejects_unknown_command ... ok
+test scale_and_size_limits ... ok
+test unknown_colors ... ok
+test png_and_rgba_match ... ok
+test prepositioned_glyphs ... ok
+test mixed_script_and_decoration ... ok
+test layout_snapshot_round_trip ... ok
+test compare_all_cases_with_serialized_commands ... ok
+
+test result: ok. 29 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.93s
+
+     Running tests/stage.rs
+
+running 15 tests
+test fp16_overflow_is_rejected ... ok
+test p3_and_pq_preserve_wide_gamut ... ok
+test alpha_order_and_no_double_hit_on_diagonal ... ok
+test hdr_png_roundtrip ... ok
+test pq_known_values ... ok
+test p3_inside_bt2020_roundtrips ... ok
+test occlusion_and_outside ... ok
+test invalid_geometry_and_limits ... ok
+test linear_exr_roundtrip ... ok
+test sdr_and_hdr_have_different_blending_spaces ... ok
+test scrgb_units_and_alpha ... ok
+test transparent_edge_and_nonzero_origin ... ok
+test near_clip_and_perspective_colors ... ok
+test hdr_texel_and_mapping ... ok
+Adapter Vulkan / llvmpipe (LLVM 19.1.7, 256 bits) / Cpu / Mesa 25.0.7-2+deb13u1 (LLVM 19.1.7)
+depth 1x mean max-channel error 0.0000000, 0/4355 above 0.04
+depth 2x mean max-channel error 0.0000000, 0/4355 above 0.04
+alpha 1x mean max-channel error 0.0000000, 0/4225 above 0.04
+alpha 2x mean max-channel error 0.0000000, 0/4225 above 0.04
+clip 1x mean max-channel error 0.0000794, 0/8051 above 0.04
+clip 2x mean max-channel error 0.0000753, 0/8051 above 0.04
+normal 1x mean max-channel error 0.0000949, 0/17875 above 0.04
+normal 2x mean max-channel error 0.0000894, 0/17875 above 0.04
+orbit 1x mean max-channel error 0.0001150, 2/96000 above 0.04
+orbit 2x mean max-channel error 0.0000931, 0/96000 above 0.04
+test gpu_vs_reference ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.45s
+
+   Doc-tests browser_paint
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

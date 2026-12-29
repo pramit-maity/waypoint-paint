@@ -1,0 +1,56 @@
+[package]
+name = "browser-paint"
+version = "0.5.0"
+edition = "2024"
+rust-version = "1.90"
+publish = false
+description = "Rust display lists, HDR and GPU mesh rasterization"
+
+[[bin]]
+name = "paint"
+path = "src/main.rs"
+
+[dependencies]
+glam = "0.30"
+lyon_tessellation = "1"
+half = "2"
+exr = { version = "1.74", default-features = false }
+bytemuck = {version="1",features=["derive"]}
+pollster = "0.4"
+naga = { version = "26", default-features = false }
+wgpu = { version="26", default-features = false, features=["std","dx12","vulkan","naga-ir"] }
+tiny-skia = "0.11.4"
+svgtypes = "0.15"
+rustybuzz = "0.20"
+unicode-bidi = "0.3"
+unicode-script = "0.5"
+csscolorparser = "0.7"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+png = "0.17"
+
+[profile.release]
+strip = true
+codegen-units = 16
+opt-level = 2
+[profile.dev]
+debug = 0
+
+[target.'cfg(windows)'.dependencies]
+winit = { version="0.30", default-features=false, features=["rwh_06"] }
+
+[features]
+desktop=["dep:blitz-dom","dep:blitz-paint","dep:anyrender","dep:anyrender_vello_cpu"]
+[dependencies.blitz-dom]
+version="=0.3.0-beta.8"
+default-features=false
+optional=true
+[dependencies.blitz-paint]
+version="=0.3.0-beta.8"
+optional=true
+[dependencies.anyrender]
+version="0.16"
+optional=true
+[dependencies.anyrender_vello_cpu]
+version="0.20"
+optional=true

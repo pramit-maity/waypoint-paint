@@ -1,0 +1,88 @@
+{
+  "width": 620,
+  "height": 220,
+  "background": "#eff3ee",
+  "items": [
+    {
+      "type": "box",
+      "rect": [
+        24,
+        25,
+        180,
+        120
+      ],
+      "fill": "#fefefe",
+      "border": {
+        "color": "#216050",
+        "width": 8,
+        "style": "dashed"
+      }
+    },
+    {
+      "type": "text",
+      "text": "Dashed",
+      "at": [
+        114,
+        182
+      ],
+      "align": "center",
+      "font": "sans-bold",
+      "size": 19,
+      "color": "#153d3c"
+    },
+    {
+      "type": "box",
+      "rect": [
+        220,
+        25,
+        180,
+        120
+      ],
+      "fill": "#fefefe",
+      "border": {
+        "color": "#216050",
+        "width": 8,
+        "style": "dotted"
+      }
+    },
+    {
+      "type": "text",
+      "text": "Dotted",
+      "at": [
+        310,
+        182
+      ],
+      "align": "center",
+      "font": "sans-bold",
+      "size": 19,
+      "color": "#153d3c"
+    },
+    {
+      "type": "box",
+      "rect": [
+        416,
+        25,
+        180,
+        120
+      ],
+      "fill": "#fefefe",
+      "border": {
+        "color": "#216050",
+        "width": 8,
+        "style": "double"
+      }
+    },
+    {
+      "type": "text",
+      "text": "Double",
+      "at": [
+        506,
+        182
+      ],
+      "align": "center",
+      "font": "sans-bold",
+      "size": 19,
+      "color": "#153d3c"
+    }
+  ]
+}

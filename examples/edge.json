@@ -1,0 +1,102 @@
+{
+  "width": 440,
+  "height": 208,
+  "background": "#11273a",
+  "items": [
+    {
+      "type": "group",
+      "items": [
+        {
+          "type": "box",
+          "rect": [
+            -187,
+            4,
+            186,
+            186
+          ],
+          "fill": "#fff",
+          "radius": 100
+        }
+      ],
+      "filters": [
+        {
+          "kind": "drop-shadow",
+          "value": {
+            "offset": [
+              153,
+              7
+            ],
+            "blur": 11,
+            "color": "#56e8be"
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "items": [
+        {
+          "type": "box",
+          "rect": [
+            341,
+            -114,
+            163,
+            190
+          ],
+          "fill": "#3e88f7",
+          "radius": 109
+        }
+      ],
+      "filters": [
+        {
+          "kind": "blur",
+          "value": 27
+        }
+      ]
+    },
+    {
+      "type": "box",
+      "rect": [
+        68,
+        49,
+        304,
+        110
+      ],
+      "fill": "#1e374a",
+      "radius": 15
+    },
+    {
+      "type": "text",
+      "text": "Display list",
+      "at": [
+        93,
+        92
+      ],
+      "size": 27,
+      "color": "#fff",
+      "font": "sans-bold"
+    },
+    {
+      "type": "text",
+      "text": "Clipping and filters",
+      "at": [
+        93,
+        128
+      ],
+      "size": 17,
+      "color": "#d0e9f2",
+      "font": "sans"
+    },
+    {
+      "type": "box",
+      "rect": [
+        319,
+        96,
+        12,
+        12
+      ],
+      "fill": "#b2f6ce",
+      "radius": 6
+    }
+  ]
+}

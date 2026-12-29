@@ -1,0 +1,21 @@
+{
+  "width": 480,
+  "height": 180,
+  "background": "#eff3ee",
+  "items": [
+    {
+      "type": "box",
+      "rect": [24, 24, 432, 132],
+      "radius": 24,
+      "fill": {
+        "kind": "linear",
+        "from": [24, 24],
+        "to": [456, 156],
+        "stops": [[0, "#163945"], [1, "#436359"]]
+      },
+      "shadows": [{"offset": [0, 6], "blur": 16, "color": "#10333340"}]
+    },
+    {"type":"text", "text":"Hello, Kolkata", "at":[52,87], "size":34, "font":"serif-bold", "color":"white"},
+    {"type":"text", "text":"নমস্কার কলকাতা", "at":[53,125], "size":22, "color":"#e0efba"}
+  ]
+}
