@@ -1,0 +1,73 @@
+{
+  "width": 1000,
+  "height": 416,
+  "background": "#f3f6f5",
+  "items": [
+    {
+      "type": "text",
+      "text": "Painting beyond the viewport",
+      "at": [
+        44,
+        60
+      ],
+      "size": 35,
+      "color": "#173244",
+      "font": "sans-bold"
+    },
+    {
+      "type": "text",
+      "text": "An offscreen shape casts a green shadow. A blue blur crosses the top edge.",
+      "at": [
+        46,
+        96
+      ],
+      "size": 19,
+      "color": "#485f6b",
+      "font": "sans"
+    },
+    {
+      "type": "text",
+      "text": "V1    /    Crop first",
+      "at": [
+        46,
+        153
+      ],
+      "size": 17,
+      "color": "#754832",
+      "font": "mono-bold"
+    },
+    {
+      "type": "text",
+      "text": "V2    /    Filter first",
+      "at": [
+        516,
+        153
+      ],
+      "size": 17,
+      "color": "#206a56",
+      "font": "mono-bold"
+    },
+    {
+      "type": "image",
+      "rect": [
+        46,
+        170,
+        440,
+        208
+      ],
+      "image": "before",
+      "radius": 12
+    },
+    {
+      "type": "image",
+      "rect": [
+        516,
+        170,
+        440,
+        208
+      ],
+      "image": "after",
+      "radius": 12
+    }
+  ]
+}

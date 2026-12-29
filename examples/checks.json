@@ -1,0 +1,400 @@
+[
+  [
+    "solid",
+    {
+      "type": "box",
+      "rect": [
+        0,
+        0,
+        8,
+        8
+      ],
+      "fill": "red"
+    },
+    [
+      255,
+      0,
+      0,
+      255
+    ]
+  ],
+  [
+    "translucency",
+    {
+      "type": "box",
+      "rect": [
+        0,
+        0,
+        8,
+        8
+      ],
+      "fill": "#ff000080"
+    },
+    [
+      128,
+      0,
+      0,
+      128
+    ]
+  ],
+  [
+    "gradient",
+    {
+      "type": "box",
+      "rect": [
+        0,
+        0,
+        8,
+        8
+      ],
+      "fill": {
+        "kind": "linear",
+        "from": [
+          0,
+          0
+        ],
+        "to": [
+          9,
+          0
+        ],
+        "stops": [
+          [
+            0,
+            "red"
+          ],
+          [
+            1,
+            "blue"
+          ]
+        ]
+      }
+    },
+    [
+      128,
+      0,
+      128,
+      255
+    ]
+  ],
+  [
+    "rounded box",
+    {
+      "type": "box",
+      "rect": [
+        0,
+        0,
+        8,
+        8
+      ],
+      "fill": "red",
+      "radius": 8
+    },
+    [
+      255,
+      0,
+      0,
+      255
+    ]
+  ],
+  [
+    "path",
+    {
+      "type": "path",
+      "d": "M0 0H8V8H0Z",
+      "fill": "red"
+    },
+    [
+      255,
+      0,
+      0,
+      255
+    ]
+  ],
+  [
+    "border",
+    {
+      "type": "box",
+      "rect": [
+        0,
+        0,
+        8,
+        8
+      ],
+      "fill": "red",
+      "border": {
+        "width": 1,
+        "color": "blue"
+      }
+    },
+    [
+      255,
+      0,
+      0,
+      255
+    ]
+  ],
+  [
+    "clip",
+    {
+      "type": "group",
+      "items": [
+        {
+          "type": "box",
+          "rect": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "fill": "red"
+        }
+      ],
+      "clip": {
+        "rect": [
+          0,
+          0,
+          2,
+          2
+        ]
+      }
+    },
+    [
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  [
+    "opacity",
+    {
+      "type": "group",
+      "items": [
+        {
+          "type": "box",
+          "rect": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "fill": "red"
+        }
+      ],
+      "opacity": 0.5
+    },
+    [
+      128,
+      0,
+      0,
+      128
+    ]
+  ],
+  [
+    "mask",
+    {
+      "type": "group",
+      "items": [
+        {
+          "type": "box",
+          "rect": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "fill": "red"
+        }
+      ],
+      "mask": [
+        {
+          "type": "box",
+          "rect": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "fill": "#ffffff80"
+        }
+      ]
+    },
+    [
+      128,
+      0,
+      0,
+      128
+    ]
+  ],
+  [
+    "transform",
+    {
+      "type": "group",
+      "items": [
+        {
+          "type": "box",
+          "rect": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "fill": "red"
+        }
+      ],
+      "transform": [
+        1,
+        0,
+        0,
+        1,
+        6,
+        0
+      ]
+    },
+    [
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  [
+    "filter",
+    {
+      "type": "group",
+      "items": [
+        {
+          "type": "box",
+          "rect": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "fill": "red"
+        }
+      ],
+      "filters": [
+        {
+          "kind": "invert",
+          "value": 1
+        }
+      ]
+    },
+    [
+      0,
+      255,
+      255,
+      255
+    ]
+  ],
+  [
+    "image",
+    {
+      "type": "image",
+      "image": "pixel",
+      "rect": [
+        0,
+        0,
+        8,
+        8
+      ]
+    },
+    [
+      255,
+      255,
+      0,
+      255
+    ]
+  ],
+  [
+    "offscreen shadow",
+    {
+      "type": "group",
+      "items": [
+        {
+          "type": "box",
+          "rect": [
+            -12,
+            0,
+            8,
+            8
+          ],
+          "fill": "red"
+        }
+      ],
+      "filters": [
+        {
+          "kind": "drop-shadow",
+          "value": {
+            "offset": [
+              12,
+              0
+            ],
+            "blur": 0,
+            "color": "blue"
+          }
+        }
+      ]
+    },
+    [
+      0,
+      0,
+      255,
+      255
+    ]
+  ],
+  [
+    "oversized blur",
+    {
+      "type": "group",
+      "items": [
+        {
+          "type": "box",
+          "rect": [
+            -16,
+            -16,
+            40,
+            40
+          ],
+          "fill": "red"
+        }
+      ],
+      "filters": [
+        {
+          "kind": "blur",
+          "value": 2
+        }
+      ]
+    },
+    [
+      255,
+      0,
+      0,
+      255
+    ]
+  ],
+  [
+    "two-pixel rule",
+    {
+      "type": "box",
+      "rect": [
+        0,
+        4,
+        8,
+        8
+      ],
+      "border": {
+        "width": 2,
+        "color": "lime",
+        "style": "double"
+      }
+    },
+    [
+      0,
+      255,
+      0,
+      255
+    ]
+  ]
+]

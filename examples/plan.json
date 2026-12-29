@@ -1,0 +1,11 @@
+{
+ "background":"#eff3ee",
+ "entries":[
+ {"id":"panel","fill":"#173647","border_color":"#325462","radius":24},
+ {"id":"section","text_color":"#85e4b0","font":"mono"},
+ {"id":"headline","text_color":"white","font":"sans-bold"},
+ {"id":"a","fill":"#85e4b0","radius":8},
+ {"id":"b","fill":"#f0bd74","radius":8},
+ {"id":"c","fill":"#e78064","radius":8}
+ ]
+}

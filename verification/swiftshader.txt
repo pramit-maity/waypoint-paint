@@ -1,0 +1,33 @@
+    Finished `release` profile [optimized] target(s) in 1.42s
+     Running tests/stage.rs
+
+running 15 tests
+test fp16_overflow_is_rejected ... ok
+test alpha_order_and_no_double_hit_on_diagonal ... ok
+test invalid_geometry_and_limits ... ok
+test hdr_png_roundtrip ... ok
+test hdr_texel_and_mapping ... ok
+test linear_exr_roundtrip ... ok
+test near_clip_and_perspective_colors ... ok
+test p3_and_pq_preserve_wide_gamut ... ok
+test p3_inside_bt2020_roundtrips ... ok
+test pq_known_values ... ok
+test sdr_and_hdr_have_different_blending_spaces ... ok
+test scrgb_units_and_alpha ... ok
+test occlusion_and_outside ... ok
+test transparent_edge_and_nonzero_origin ... ok
+Adapter Vulkan / SwiftShader Device (Subzero) / Cpu / 
+depth 1x mean max-channel error 0.0000000, 0/4355 above 0.04
+depth 2x mean max-channel error 0.0000000, 0/4355 above 0.04
+alpha 1x mean max-channel error 0.0000000, 0/4225 above 0.04
+alpha 2x mean max-channel error 0.0000000, 0/4225 above 0.04
+clip 1x mean max-channel error 0.0001486, 0/8051 above 0.04
+clip 2x mean max-channel error 0.0000668, 0/8051 above 0.04
+normal 1x mean max-channel error 0.0004351, 4/17875 above 0.04
+normal 2x mean max-channel error 0.0001544, 7/17875 above 0.04
+orbit 1x mean max-channel error 0.0012637, 124/96000 above 0.04
+orbit 2x mean max-channel error 0.0005409, 98/96000 above 0.04
+test gpu_vs_reference ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.24s
+
