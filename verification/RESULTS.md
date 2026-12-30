@@ -31,7 +31,7 @@ The baseline was built from the unchanged v1 Rust sources verified against the a
 - [Version 2 default reports](after/)
 - [Version 2 optional policy reports](variants/)
 - [Debug](debug-tests.txt) and [release](release-tests.txt) each passed 45 tests. The [built-in checks](self-test.txt) passed 16/16.
-- Rust 1.100.1 on Linux x86-64 passed formatting and Clippy with warnings denied. The Windows x64 program and tests cross-compiled. The unsigned Windows executable has not been executed on Windows. See [checksum](windows-sha256.txt), [imports](windows-imports.txt) and [crate tree](windows-crates.txt).
+- Rust 1.100.1 on Linux x86-64 passed formatting and Clippy with warnings denied. The Windows x64 program and tests cross-compiled. The executable is unsigned. See [checksum](windows-sha256.txt), [imports](windows-imports.txt) and [crate tree](windows-crates.txt).
 
 ## Run a comparison
 
